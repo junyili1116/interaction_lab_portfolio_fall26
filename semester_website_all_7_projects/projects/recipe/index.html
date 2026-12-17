@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Make a Perfect Mess</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="../../timeline.html" style="position:fixed;bottom:12px;left:12px;z-index:2147483647;display:inline-block;background:#fff;color:#171717;border:1px solid #171717;padding:7px 10px;font:13px Arial,sans-serif;text-decoration:none;">← TIMELINE</a>
+  <main>
+    <h1>How to make<br>a <em>perfect mess.</em></h1>
+    <p>A recipe for making something beautifully unorganized.</p>
+    <div class="recipe">
+      <div class="instructions">
+        <h2>Ingredients</h2>
+        <p>9 little things, a little color,<br>and absolutely no rules.</p>
+        <h2>Instructions</h2>
+        <p>Check each step and watch your composition change.</p>
+        <form id="recipe">
+          <label><input type="checkbox" data-effect="move"> 1. Move everything out of place.</label>
+          <label><input type="checkbox" data-effect="tilt"> 2. Tilt things the wrong way.</label>
+          <label><input type="checkbox" data-effect="grow"> 3. Make sizes stop making sense.</label>
+          <label><input type="checkbox" data-effect="color"> 4. Add too much color.</label>
+          <label><input type="checkbox" data-effect="overlap"> 5. Make everything overlap.</label>
+          <button type="reset">Clean up ↺</button>
+        </form>
+        <p id="done" hidden>Perfect! Nothing matches.</p>
+      </div>
+      <div class="workspace" id="canvas" aria-label="A composition of nine shapes that changes as you check the recipe">
+        <div class="piece circle" style="--x:-23px;--y:26px;--r:-25deg;--s:1.25;--c:#ea95bf"></div>
+        <div class="piece word" style="--x:22px;--y:-24px;--r:18deg;--s:1.22;--c:#bce3ab">hello!</div>
+        <div class="piece lines" style="--x:-12px;--y:22px;--r:40deg;--s:.75;--c:#f29e55"></div>
+        <div class="piece square" style="--x:29px;--y:15px;--r:-17deg;--s:1.3;--c:#f0d443"></div>
+        <div class="piece star" style="--x:-22px;--y:-19px;--r:55deg;--s:1.1;--c:#a9b7ff">✳</div>
+        <div class="piece stripe" style="--x:-24px;--y:-14px;--r:-35deg;--s:1.32;--c:#f59594"></div>
+        <div class="piece oval" style="--x:15px;--y:-19px;--r:33deg;--s:1.22;--c:#a9d8ff"></div>
+        <div class="piece note" style="--x:-20px;--y:18px;--r:-12deg;--s:1.3;--c:#f6c4df">oops!</div>
+        <div class="piece dots" style="--x:-26px;--y:9px;--r:25deg;--s:1.2;--c:#b7dda3"></div>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

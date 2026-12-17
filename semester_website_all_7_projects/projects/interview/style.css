@@ -1,0 +1,97 @@
+/* The pixel title font is embedded so the site also works offline. */
+@font-face {
+    font-family: "Blue Pixels";
+    src: url("data:font/woff;base64,d09GRgABAAAAAANAAAoAAAAABxAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABPUy8yAAABZAAAAC4AAABgRL5ExmNtYXAAAAGgAAAAOQAAAEwAvwD5Z2x5ZgAAAegAAACwAAAD1L8v2rhoZWFkAAAA9AAAADYAAAA2L87vkGhoZWEAAAEsAAAAHwAAACQFSAJzaG10eAAAAZQAAAAMAAAADAKjADJsb2NhAAAB3AAAAAwAAAAMAgkC1W1heHAAAAFMAAAAGAAAACAAIgBybmFtZQAAApgAAACQAAABI2DsEJ1wb3N0AAADKAAAABYAAAAsAGQAVwABAAAAAQAAZdRBsF8PPPUAAwPoAAAAAOdJVfoAAAAA50lV+gAZAAACDQK8AAAAAwACAAAAAAAAeJxjYGRgYFb4P4eBgamQQZIhhYmXASiCAhgBSvYCwQB4nGNgZGBgYGUoYJBhAAEmBjQAAA5cAJV4nGNgZipknMDAysDCQBgwInPsgQBIOTGEMiv8n8PAwKzAkIKmXoGBAQDPLwUKAAACcQAAABkAGQAZABl4nGNgYGBiYGBgBmIRIMkIplkYLIA0FwMHUI6JwYnBlcGHIfT/f6AYnP1/PxBu+78OrAMKAEX5Da8AAAAAAAAAAJEA6wF4Aep4nGOQYZBkYGDiZdrDwMzAzsDNwM8gzCDOIM0gz6DMoM6gzaDPYMxgzmDNYM/gzODO4M3gzxDMEM4QzRDPkMyQzpDNkM/AIGxqLGqIhFmhtDEBPrnqJVOA4F9BCpjiQaKwiTFFpFAEGBgESQgheFiwk0ij+e8EBiLJK0DXURarcH8QihNK+fD4RI01HFQBxRHKIEZWyGCkcWQ/4IpLQvKofodFM8iTZEQ5khcBvVjmzXicdYyxCsIwFACvTaio4KDgnKG4dXbvLpSuTh1CKWSyFDrpr/vSPLAdfIG8y3EEOPAmI07Gcbnj5OzkldhwlpPYcqFULhZvyOxezJW7cs6Jh7KR+qlsufFRLqKvw+RdM8w+jK3vp9C9okmiWhltnCpqAhMeR8PALBQYaWX34gMdv2ZdVH+a7T9uW30BCa8t3nicY2BiwA9YgViVQZ/BgkEDAAN3ALwAAA==") format("woff");
+    font-display: swap;
+}
+
+body {
+    background: linear-gradient(#dceeff, #aecdf1, #e8f3ff);
+    color: #183d73;
+    font-family: "Courier New", monospace;
+    margin: 0;
+    min-height: 100vh;
+}
+
+main {
+    max-width: 760px;
+    margin: auto;
+    padding: 35px 28px 60px;
+}
+
+.blue-title {
+    font-family: "Blue Pixels", "Courier New", monospace;
+    font-weight: normal;
+    font-size: clamp(66px, 13vw, 152px);
+    line-height: 1;
+    text-align: center;
+    color: #285eb5;
+    margin: 38px auto 14px;
+    width: fit-content;
+}
+
+.blue-title:hover {
+    background: linear-gradient(160deg, #124cae 10%, #68b0ef 48%, #ffffff 85%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+section {
+    margin: 0 0 48px;
+}
+
+section:nth-of-type(even) {
+    margin-left: 35px;
+}
+
+h2 {
+    font-size: 21px;
+    line-height: 1.3;
+    color: #1d56a0;
+    margin-bottom: 12px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.links {
+    text-align: center;
+    margin-top: 60px;
+}
+
+a {
+    color: #1d56a0;
+    font-weight: bold;
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    color: #112e6d;
+}
+
+@media (max-width: 550px) {
+    main {
+        padding: 20px 20px 40px;
+    }
+
+    .subtitle {
+        margin-bottom: 45px;
+    }
+
+    section:nth-of-type(even) {
+        margin-left: 12px;
+    }
+
+    .blue-title {
+        margin-top: 30px;
+    }
+}

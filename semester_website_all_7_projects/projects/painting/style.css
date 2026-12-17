@@ -1,0 +1,187 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e9e6d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main canvas */
+.painting {
+    width: 90vw;
+    max-width: 1000px;
+    aspect-ratio: 86 / 69;
+    position: relative;
+    overflow: hidden;
+    background: #e9e6d9;
+}
+
+/* Pink background shape */
+.pink {
+    position: absolute;
+    inset: 0;
+    background: #d88f9d;
+    clip-path: polygon(
+        14% 10%, 43% 13%, 100% 22%,
+        100% 65%, 89% 89%, 77% 100%,
+        28% 88%, 2% 80%
+    );
+}
+
+/* Red shape at the top */
+.top-red {
+    position: absolute;
+    inset: 0;
+    background: #bd3930;
+    clip-path: polygon(
+        77% 5%, 100% 12%, 100% 19%,
+        72% 11%
+    );
+}
+
+/* Large dark gray geometric shape */
+.gray {
+    position: absolute;
+    inset: 0;
+    background: #454b49;
+    clip-path: polygon(
+        44% 0%, 82% 0%, 90% 45%,
+        99% 83%, 75% 79%, 68% 66%,
+        45% 99%, 26% 100%, 35% 50%
+    );
+}
+
+/* Black shape on top */
+.black-top {
+    position: absolute;
+    inset: 0;
+    background: #171717;
+    clip-path: polygon(
+        50% 3%, 60% 6%, 52% 24%,
+        41% 18%
+    );
+}
+
+/* Black diagonal shape on the left */
+.black-left {
+    position: absolute;
+    inset: 0;
+    background: #151515;
+    clip-path: polygon(
+        29% 49%, 35% 58%,
+        23% 85%, 15% 80%
+    );
+}
+
+/* Dark gray triangle at the bottom */
+.gray-bottom {
+    position: absolute;
+    inset: 0;
+    background: #414745;
+    clip-path: polygon(
+        32% 61%, 45% 88%,
+        26% 99%
+    );
+}
+
+/* Main red polygon */
+.red-main {
+    position: absolute;
+    inset: 0;
+    background: #c4382c;
+    clip-path: polygon(
+        9% 0%, 73% 36%,
+        59% 43%, 67% 61%,
+        83% 68%, 61% 100%,
+        50% 100%, 29% 50%
+    );
+}
+
+/* Cream polygon in the middle */
+.cream-center {
+    position: absolute;
+    inset: 0;
+    background: #eeeddd;
+    clip-path: polygon(
+        85% 30%, 91% 71%,
+        67% 61%, 59% 43%
+    );
+}
+
+/* Small red triangle on the right */
+.red-small {
+    position: absolute;
+    inset: 0;
+    background: #bf382e;
+    clip-path: polygon(
+        87% 44%, 96% 48%, 89% 57%
+    );
+}
+
+/* Pink shape at the bottom */
+.pink-bottom {
+    position: absolute;
+    inset: 0;
+    background: #d98e9d;
+    clip-path: polygon(
+        64% 100%, 75% 80%,
+        92% 80%, 100% 100%
+    );
+}
+
+/* Subtle canvas texture */
+.texture {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.12;
+    background-image:
+        repeating-linear-gradient(
+            45deg,
+            transparent 0px,
+            transparent 3px,
+            #777 3.5px,
+            transparent 4px
+        );
+}
+.caption {
+    position: absolute;
+    z-index: 20;
+
+    left: 4%;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 36%;
+    padding: 18px;
+
+    background: rgba(238, 237, 221, 0.88);
+    color: #252525;
+
+    font-family: "Courier New", monospace;
+    font-size: clamp(8px, 1vw, 12px);
+    line-height: 1.45;
+    font-weight: normal;
+}
+
+
+.caption p {
+    margin-bottom: 12px;
+}
+
+.caption .quote {
+    font-style: italic;
+}
+
+.caption .credits {
+    font-size: 0.85em;
+    line-height: 1.4;
+    margin-bottom: 0;
+}

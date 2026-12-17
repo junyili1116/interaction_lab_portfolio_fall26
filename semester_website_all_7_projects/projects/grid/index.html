@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interaction Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="../../timeline.html" style="display:block;width:fit-content;margin:8px 12px;font:14px Arial,sans-serif;">← TIMELINE</a>
+  <header id="home">
+    <div class="header-grid">
+      <nav class="menu" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#archive">Archive</a>
+        <a href="#latest">Journal</a>
+      </nav>
+      <a class="logo" href="#home">Interaction Lab</a>
+      <div class="menu utility">
+        <a href="#latest">Projects</a>
+        <a href="#about">Contact</a>
+      </div>
+    </div>
+    <nav class="categories" aria-label="Sections">
+      <a href="#featured">Features</a>
+      <a href="#latest">Art</a>
+      <a href="#latest">Essays</a>
+      <a href="#stories">Culture</a>
+      <a href="#stories">Design</a>
+      <a href="#archive">Archive</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Two equal columns. The radio buttons change the feature using CSS. -->
+    <section class="feature" id="featured" aria-label="Grid exercise">
+      <div class="feature-text">
+        <div class="headline first">
+          <h1>Interaction Lab</h1>
+          <p>Grid Exercise</p>
+        </div>
+        <div class="headline second">
+          <h1>CSS Grid</h1>
+          <p>Grid Exercise</p>
+        </div>
+        <div class="credits first">
+          <div>Interaction Lab</div>
+          <div>HTML & CSS</div>
+          <div>Grid Exercise</div>
+        </div>
+        <div class="credits second">
+          <div>Interaction Lab</div>
+          <div>HTML & CSS</div>
+          <div>Grid Exercise</div>
+        </div>
+        <div class="controls">
+          <label><input type="radio" name="feature" id="story-one" checked> ← 01</label>
+          <label><input type="radio" name="feature" id="story-two"> 02 →</label>
+        </div>
+      </div>
+      <div class="feature-visual first">
+        <div class="image-block"></div>
+      </div>
+      <div class="feature-visual second">
+        <div class="image-block"></div>
+      </div>
+    </section>
+
+    <!-- CSS animation: two identical strings create a continuous loop. -->
+    <div class="ticker" aria-label="Interaction Lab">
+      <div class="ticker-track" aria-hidden="true">
+        <span>INTERACTION LAB ✳ INTERACTION LAB ✳ INTERACTION LAB ✳ INTERACTION LAB ✳ </span>
+        <span>INTERACTION LAB ✳ INTERACTION LAB ✳ INTERACTION LAB ✳ INTERACTION LAB ✳ </span>
+      </div>
+    </div>
+
+    <!-- Equal split: two short articles and one cover article. -->
+    <section class="middle" id="latest">
+      <div class="latest">
+        <h2 class="section-title">Latest</h2>
+        <article class="story">
+          <div class="thumbnail"><div class="image-block"></div></div>
+          <div class="story-copy">
+            <span class="category">Interaction Lab</span>
+            <h3>Interaction Lab</h3>
+            <p>Grid Exercise</p>
+            <span class="byline">HTML &amp; CSS</span>
+          </div>
+        </article>
+        <article class="story">
+          <div class="thumbnail"><div class="image-block"></div></div>
+          <div class="story-copy">
+            <span class="category">Interaction Lab</span>
+            <h3>Interaction Lab</h3>
+            <p>Grid Exercise</p>
+            <span class="byline">HTML &amp; CSS</span>
+          </div>
+        </article>
+      </div>
+      <div class="cover">
+        <h2 class="section-title">On the Cover</h2>
+        <article class="cover-story">
+          <div class="cover-image"><div class="image-block"></div></div>
+          <h3>Interaction Lab</h3>
+          <p>Grid Exercise</p>
+          <span class="byline">HTML &amp; CSS</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- A wider article list with a narrow archive column. -->
+    <section class="lower" id="stories">
+      <div class="story-list">
+        <article class="story">
+          <div class="thumbnail"><div class="image-block"></div></div>
+          <div class="story-copy">
+            <span class="category">Interaction Lab</span>
+            <h3>Interaction Lab</h3>
+            <p>Grid Exercise</p>
+            <span class="byline">HTML &amp; CSS</span>
+          </div>
+        </article>
+        <article class="story">
+          <div class="thumbnail"><div class="image-block"></div></div>
+          <div class="story-copy">
+            <span class="category">Interaction Lab</span>
+            <h3>Interaction Lab</h3>
+            <p>Grid Exercise</p>
+            <span class="byline">HTML &amp; CSS</span>
+          </div>
+        </article>
+        <article class="story">
+          <div class="thumbnail"><div class="image-block"></div></div>
+          <div class="story-copy">
+            <span class="category">Interaction Lab</span>
+            <h3>Interaction Lab</h3>
+            <p>Grid Exercise</p>
+            <span class="byline">HTML &amp; CSS</span>
+          </div>
+        </article>
+      </div>
+      <aside id="archive">
+        <h2 class="section-title">From the<br>Archive</h2>
+        <article class="archive-card">
+          <div class="archive-image"><div class="image-block"></div></div>
+          <h3>Interaction Lab</h3>
+          <span class="category">Interaction Lab</span>
+        </article>
+        <article class="archive-card">
+          <div class="archive-image"><div class="image-block"></div></div>
+          <h3>Interaction Lab</h3>
+          <span class="category">Interaction Lab</span>
+        </article>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="about">
+    <div><strong>Interaction Lab</strong><p>Grid Exercise</p></div>
+    <a href="#home">Back to start ↑</a>
+  </footer>
+</body>
+</html>
